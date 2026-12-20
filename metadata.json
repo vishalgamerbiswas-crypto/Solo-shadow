@@ -1,0 +1,6 @@
+{
+  "name": "DARK SYSTEM",
+  "description": "A 3D low-poly isometric anime dark-fantasy action RPG featuring an original shadow hunter, ancient castle battlefield, and summonable shadow army.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
